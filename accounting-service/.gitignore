@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual environments
+venv/
+env/
+
+# IDEs / Editors
+.vscode/
+.idea/
+
+# Byte-compiled / optimized
+*.log
+
+# Environment variables
+*.env
+.env.*
+
+# FastAPI / Uvicorn
+*.pid
+
+# Migrations (if using Alembic)
+alembic/versions/*.pyc
+
+# Cache
+.cache/
